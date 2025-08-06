@@ -1,0 +1,123 @@
+@media(max-width:950px) {
+    .nav_list {
+        gap: 30px;
+    }
+}
+
+@media (max-width:850px) {
+    .section1 {
+        flex-wrap: wrap;
+        padding-top: 30px;
+    }
+
+    .section1_text {
+        width: 100%;
+        height: auto;
+    }
+
+    .section1_imgs {
+        width: 100%;
+        height: auto;
+        justify-content: center;
+
+        img {
+            height: 350px;
+        }
+    }
+}
+
+@media (max-width:815px) {
+    .shop_container {
+        grid-template-columns: repeat(3, 1fr);
+        padding-inline: 20px;
+        justify-content: space-between;
+    }
+
+}
+
+@media (max-width:715px) {
+    .shop_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cart_item {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+    }
+
+}
+
+
+@media(max-width:600px) {
+    .footer_container {
+        flex-wrap: wrap;
+        gap: 50px;
+        padding-block: 40px;
+    }
+}
+
+@media (max-width:500px) {
+    .nav {
+        position: absolute;
+        left: 0;
+        background: var(--gray1);
+        top: 64px;
+        width: 100%;
+        padding: 20px;
+        transform: translateX(-150%);
+        transition: 1s;
+    }
+
+    .nav_list {
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        align-items: center;
+
+    }
+
+    .nav_link {
+        color: white;
+    }
+
+    .burger_menu {
+        display: flex;
+    }
+
+    .product_btn {
+        padding: 0;
+        width: 100%;
+        height: 42px;
+    }
+
+    .cart_container {
+        width: 100%;
+    }
+
+    .cart_item {
+        padding: 0px;
+    }
+ .shop_container {
+        padding-inline: 10px;
+    }
+
+}
+
+
+
+
+@media(max-width:400px) {
+    .header_container {
+        width: 100%;
+    }
+
+    .cart_item {
+        padding: 15px;
+    }
+    .product{
+  padding: 15px 5px;
+    }
+
+   
+}
